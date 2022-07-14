@@ -79,6 +79,7 @@ element를 앞으로 하나씩 당겨서 `재배치`하는 작업 떄문에 `오
 하지만 노드를 매번 생성할 수 없으니 이를 관리해주는 
 
     class LinkedList<T> {
+
     }
 
 LinkedList를 만들어 보자
@@ -114,7 +115,7 @@ append의 경우 연결리스트의 `가장 마지막 노드`를 찾아내어 �
 (당연하겠지만 가장 마지막 노드는 다음 연결 대상이 없기 때문이다.)
 
     func append(data: T?) {
-        //head가 없는 경우 Node를 생성 후 head로 지정해준다
+        // head가 없는 경우 Node를 생성 후 head로 지정해준다
         if head == nil {
             head = Node(data: data)
             
@@ -143,7 +144,7 @@ append의 경우 연결리스트의 `가장 마지막 노드`를 찾아내어 �
 index로 추가하고 싶다면 추가 및 삭제를 직접 구현해주어야 한다는 단점이 있다.
 
     func insert(data: T?, at index: Int) {
-        //head가 없는 경우 Node를 생성 후 head로 지정한다
+        // head가 없는 경우 Node를 생성 후 head로 지정한다
         if head == nil {
             head = Node(data: data)
             
