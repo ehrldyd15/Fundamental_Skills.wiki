@@ -1,4 +1,7 @@
-# CI / CD
+# CI / CD 지속적 통합(Continuous Integration) / 지속적 배포(Continuous Deployment)
+
+
+CI / CD 란?
 
 
 
