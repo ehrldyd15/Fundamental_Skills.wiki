@@ -108,6 +108,12 @@ Push Server에서 이를 맞춰서 APNs에게 보내줘야 한다.
 
 참고로 APNs 방식 말고 FCM 방식을 사용하면 인증서를 갱신할 필요가 없다.
 
+## 인증서 발급 방법
+
+아래 링크 참고 
+
+https://babbab2.tistory.com/57?category=831129
+
 ### 참고 자료
 
 https://babbab2.tistory.com/63
