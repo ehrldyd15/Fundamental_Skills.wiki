@@ -1,6 +1,46 @@
 # 도메인(domain)
 
+## IP란?
 
+인터넷에 연결되어 있는 장치(컴퓨터, 스마트폰, 타블릿, 서버 등등)들은 각각의 장치를 식별할 수 있는 주소를 가지고 있는데 이를 ip라고 한다. 
+
+예) 115.68.24.88, 192.168.0.1
+
+## 도메인(domain)이란?
+
+ip는 사람이 이해하고 기억하기 어렵기 때문에 이를 위해서 각 ip에 이름을 부여할 수 있게 했는데, 이것을 도메인이라고 한다.
+
+![스크린샷 2022-10-05 오전 10 37 11](https://user-images.githubusercontent.com/46097621/193960789-c19fd1bb-a411-426e-9a74-aaa3cb7d154d.png)
+
+## 도메인의 구성요소
+
+컴퓨터의 이름과 최상위 도메인으로 구성되어 있다. 예를들면 아래와 같다.
+
+`opentutorials.org`
+
+- opentutorials: 컴퓨터의 이름
+
+- org: 최상위 도메인 - 비영리단체
+
+`daum.co.kr`
+
+- daum: 컴퓨터의 이름
+
+- co: 국가 형태의 최상위 도메인을 의미
+
+- kr: 대한민국의 NIC에서 관리하는 도메인을 의
+
+## URL의 이해
+
+도메인은 장치를 식별하기 위한 주소다.
+
+URL은 도메인 + 경로 
+
+예를 들어서 https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/121/298.png가 있을 때
+
+- 도메인: opentutorials.org
+
+- URL: https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/121/298.png
 
 ### 참고 자료
 
